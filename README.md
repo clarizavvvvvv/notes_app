@@ -2,8 +2,8 @@
 
 ## 👥 Anggota Kelompok
 
-1. Candra Qoriul Umma
-2. Nama Siswa 2
+1. barby clariza okvinasya/06
+2. Nadia Clariza Okvinasya
 
 ## 📝 Deskripsi
 
