@@ -3,7 +3,7 @@
 ## 👥 Anggota Kelompok
 
 1. barby clariza okvinasya/06
-2. Nadia Clariza Okvinasya
+2. Nadia sheira dewi/20
 
 ## 📝 Deskripsi
 
